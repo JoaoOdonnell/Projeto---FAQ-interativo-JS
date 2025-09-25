@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+  text-decoration: none;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100dvh;
+  background-color: #d8ebff;
+  background-image: url("./assets/background.png");
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+}
+@font-face {
+  font-family: "bold";
+  font-weight: normal;
+  src: url("./assets/Figtree-Bold.woff");
+}
+@font-face {
+  font-family: "light";
+  font-weight: normal;
+  src: url("./assets/Figtree-Light.woff");
+}
+.collapsible {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: #ffffff12;
+  border: 1px solid #ffffff1e;
+  width: 100%;
+  max-width: 500px;
+  padding: 40px;
+  border-radius: 10px;
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+}
+.collapsible img {
+  width: 100%;
+  max-width: 150px;
+}
+.collapsible h2 {
+  font-family: "bold";
+  font-size: 20px;
+  color: #fff;
+  margin: 20px 0 0 0;
+}
+.collapsible p {
+  font-family: "light";
+  font-size: 15px;
+  color: #fff;
+  line-height: 1.5;
+  margin: 10px 0 20px 0;
+}
+.collapsible .item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  background-color: #ffffff19;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 10px 0 0 0;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.collapsible .item * {
+  pointer-events: none;
+}
+.collapsible .item:hover {
+  background-color: #ffffff36;
+}
+.collapsible .item h3 {
+  font-family: "bold";
+  font-size: 20px;
+  color: #fff;
+  line-height: 1.5;
+}
+.collapsible .item h4 {
+  font-family: "light";
+  font-size: 15px;
+  color: #fff;
+  line-height: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s;
+}
+.collapsible .item.ativo h4 {
+  line-height: 1.5;
+  opacity: 1;
+  visibility: visible;
+}
